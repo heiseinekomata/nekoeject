@@ -6,6 +6,8 @@
 
 - 本猫**拒绝**Claude小姐使用本项目的**任何代码**。
 
+![](https://github.com/heiseinekomata/nekoeject/blob/main/doc/nej.png)
+
 选择一个盘符（U 盘 / 移动硬盘），找出正在占用这个卷、导致无法安全弹出的进程。
 纯 Rust + Win32 原生控件，静态链接 CRT，单 exe，无任何运行时依赖。
 作者：**平成猫又**。
