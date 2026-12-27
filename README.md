@@ -1,4 +1,4 @@
-# nekoeject v0.01.r3
+# NekoEject v0.01.r3 猫猫弹盘小工具
 
 ###   协议MITNC-1.0
 
